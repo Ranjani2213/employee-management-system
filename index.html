@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Employee Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Employee Registration</h2>
+
+<input type="text" id="name" placeholder="Enter Name">
+
+<input type="number" id="age" placeholder="Enter Age">
+
+<input type="email" id="email" placeholder="Enter Email">
+
+<input type="text" id="department" placeholder="Enter Department">
+
+<button onclick="saveEmployee()">Submit</button>
+
+<button type="button" onclick="refreshForm()">Refresh</button>
+
+</div>
+
+<table border="1" cellpadding="10">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Email</th>
+            <th>Department</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+
+    <tbody id="tableBody"></tbody>
+</table>
+
+<br><br>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
